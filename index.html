@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Family Love Book</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#8e1650"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--bg:#ffe86b;--cd:#fffbe0;--tx:#2b2200;--pr:#8e1650;--bl:#1b74e4;--fs:15px;--ff:'Cairo',system-ui,Tahoma,sans-serif}/* للعودة للخط السابق: --ff:system-ui,Tahoma,sans-serif */
+.t2{--bg:#e3d4ff;--cd:#f6f0ff;--tx:#2a1b4d}.t3{--bg:#ffc9de;--cd:#fff0f6;--tx:#4d1b33}
+.t4{--bg:#fff;--cd:#f0f2f5;--tx:#1c1e21}.t5{--bg:#0d2b5e;--cd:#173f82;--tx:#eaf2ff;--pr:#ff8fc0}.t6{--bg:#17181a;--cd:#25272b;--tx:#eee;--pr:#ff8fc0}.t7{--bg:#d4efb0;--cd:#eefadb;--tx:#1f3a12}
+.tt{display:flex;align-items:center;justify-content:space-between;gap:4px}.tt>div:nth-child(2){flex:1}
+.wg{width:50px;background:var(--cd);border:2px solid var(--pr);border-radius:12px;padding:2px;display:flex;flex-direction:column;align-items:center;font-size:.62em;font-weight:800;color:var(--tx);line-height:1.2;cursor:pointer;flex:none}.wg i{font-style:normal;font-size:1.7em}.wg b{background:var(--pr);color:#fff;border-radius:6px;padding:0 6px}.wg u{text-decoration:none;border:1px solid #0004;border-radius:6px;width:100%;text-align:center;opacity:.8}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;height:100dvh;overflow:hidden;margin:0}
+body{background:var(--bg);color:var(--tx);font:var(--fs)/1.5 var(--ff)}
+#app{position:fixed;inset:0;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top)}
+#hd{padding:4px 8px;text-align:center;flex:none}
+.lg{font-weight:800;font-size:1.05em}.sl{font-size:.8em;color:var(--pr);font-weight:700}
+.mid{flex:1;text-align:center;font-weight:800;font-size:.85em;line-height:1.3;color:var(--pr)}
+.row{display:flex;gap:6px;align-items:center;justify-content:space-between;margin:5px 0}
+.pill{border:2px solid var(--pr);background:var(--cd);color:var(--tx);border-radius:10px;padding:3px 7px;font-weight:700;font-size:.8em}
+.pill.on{background:var(--pr);color:#fff}
+.ib{background:var(--pr);color:#fff;border:0;border-radius:10px;padding:5px 9px}
+.dots{display:flex;gap:8px;justify-content:center}.dots i{width:24px;height:24px;border-radius:50%;border:3px solid #ccc;cursor:pointer}
+#main{flex:1;position:relative;min-height:0}
+.scr{display:none;position:absolute;inset:0;overflow-y:auto;padding:8px 10px 14px}.scr.on{display:block}
+input,textarea{width:100%;padding:11px;border-radius:12px;border:1px solid #c9b84a;background:var(--cd);color:var(--tx);font:inherit;margin:4px 0 10px}
+.btn{display:block;width:100%;border:0;border-radius:12px;padding:12px;background:linear-gradient(90deg,#c2185b,#7b0f3f);color:#ffd600;font:800 1.1em inherit;font-family:inherit}
+.lk{display:block;text-align:center;color:var(--pr);text-decoration:underline;margin:10px;font-weight:700}
+.err{color:#b00020;text-align:center;font-weight:700;min-height:1.5em}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.d{border-radius:20px;padding:14px 8px;color:#fff;text-align:center;min-height:128px;display:flex;flex-direction:column;justify-content:center;gap:3px;box-shadow:0 4px 10px #0003;cursor:pointer}
+.d b{font-size:1.15em;text-shadow:0 1px 3px #000}.d small{color:#ffd600;font-weight:700}.d span{font-size:1.6em}
+#doors .g{height:100%;grid-template-rows:1fr 1fr .8fr}.d{min-height:0}
+.d b,.d small{font-family:var(--ff)}.d b{font-weight:800}.d1 b:first-child,.d3 b:first-child,.d5 b:first-child{font-size:1.35em}
+.d1{background:linear-gradient(#a0104f,#6f0b36)}.d2{background:linear-gradient(#d84315,#8f2a0a)}.d3{background:linear-gradient(#a86400,#654000)}
+.d4{background:linear-gradient(#1f8a3b,#0f5224)}.d5{grid-column:1/3;background:linear-gradient(#6a3fb8,#2c1a6b)}
+.nb{position:sticky;top:-8px;z-index:5;background:var(--cd);display:flex;align-items:center;gap:12px;padding:9px 8px;margin:-8px -10px 8px;border-bottom:1px solid #0002}
+.nb h3{flex:1;font-size:1em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.nb a{font-size:1.25em;cursor:pointer}
+.c{background:var(--cd);border-radius:14px;padding:10px;margin:8px 0;box-shadow:0 1px 4px #0002}
+.ph{display:flex;gap:8px;align-items:center}.av{width:40px;height:40px;border-radius:50%;background:#e6b8cc;display:grid;place-items:center;flex:none;position:relative}
+.on1:after{content:"";position:absolute;bottom:0;left:0;width:11px;height:11px;border-radius:50%;background:#2e9b3a;border:2px solid #fff}
+.md{height:170px;border-radius:10px;margin:8px 0;display:grid;place-items:center;font-size:2.6em;color:#fff;background:linear-gradient(135deg,#d84315,#ffb300)}
+.bar{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.bar button{border:0;border-radius:18px;padding:7px 2px;background:#0001;color:var(--tx);font:inherit;font-size:.82em;font-weight:700}
+.bd{display:inline-block;background:var(--pr);color:#fff;border-radius:8px;padding:1px 8px;font-size:.72em}
+.st{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}.st div{flex:none;width:84px;height:130px;border-radius:12px;background:linear-gradient(#26a69a,#1e88e5);color:#fff;display:grid;place-items:center;font-size:.8em;font-weight:700;text-align:center}
+.cv{height:150px;border-radius:12px;background:linear-gradient(120deg,#2e7d32,#f9a825,#c2185b);position:relative}
+.pf{width:96px;height:96px;font-size:2.6em;border:3px solid var(--cd);margin:-48px auto 0;position:relative}
+.tabs{display:flex;border-bottom:1px solid #0003}.tabs span{flex:1;text-align:center;padding:8px;font-weight:700}.tabs .on{color:var(--bl);border-bottom:3px solid var(--bl)}
+#ov{position:fixed;inset:0;background:#0006;display:none;z-index:20}
+#sh{position:fixed;left:0;right:0;bottom:0;max-height:78%;overflow:auto;background:var(--cd);border-radius:20px 20px 0 0;padding:14px;z-index:21;display:none;transform:translateY(0)}
+#sh.sd{top:0;bottom:0;width:78%;max-height:none;border-radius:0}
+.it{display:flex;gap:12px;align-items:center;padding:11px 4px;font-weight:700;cursor:pointer}.it small{display:block;font-weight:400;opacity:.7}.red{color:#d32f2f}
+#rx{position:fixed;display:none;z-index:30;background:var(--cd);border-radius:30px;padding:8px 10px;box-shadow:0 4px 16px #0005;font-size:1.7em;gap:8px}
+.hd{position:fixed;z-index:10;background:var(--pr);color:#fff;border:0;padding:12px 6px}
+.hr,.hl{width:22px;padding:12px 3px;font-size:.85em;opacity:.92}#login,#doors{padding-inline:28px}
+.hr{right:0;top:42%;border-radius:12px 0 0 12px}.hl{left:0;top:42%;border-radius:0 12px 12px 0}.hb{bottom:0;left:42%;border-radius:12px 12px 0 0;padding:4px 18px}
+#tt{position:fixed;bottom:60px;left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:8px 16px;border-radius:20px;z-index:40;display:none}
+</style></head><body class="t1"><div id="app">
+<div id="hd">
+ <div class="tt"><div class="wg" data-a="ph"><i>📞</i>هاتف المحبة</div><div><div class="lg" data-nt>📚❤️ Family love book ❤️📚</div><div class="sl">📚🌺 حب • سلامة • صحة • قوة • شفاء 🌺📚</div></div><div class="wg" data-a="ai"><b data-nt>Ai</b><i>✨</i><u>اسأل</u></div></div>
+ <div class="row"><div id="lb"></div><div class="mid">زيادة خيرات وبركة<br>الماضي والحاضر</div><div><button class="ib" id="gl">🌐</button> <button class="ib" id="zm">أ+</button> <button class="ib" id="sr">🔍</button></div></div>
+ <div class="dots" id="dt"></div>
+</div>
+<div id="main">
+<div class="scr on" id="login"><p style="text-align:center;font-weight:800;margin:14px" id="vq"></p>
+ <label id="le"></label><input id="em" type="email" autocomplete="username">
+ <label id="lp"></label><input id="pw" type="password" autocomplete="current-password">
+ <button class="btn" id="go"></button><a class="lk" id="fg"></a><a class="lk" id="nw"></a><a class="lk" id="gv">✉️ التحقق عبر Gmail</a><a class="lk" id="bv">تعذّر وصول رسالة Gmail؟ تحقق ببياناتك</a><div class="err" id="er"></div></div>
+<div class="scr" id="doors"><div class="g">
+ <div class="d d1" data-go="home"><b>سعادة • أخلاق <span>👨‍👩‍👧‍👦</span></b><b>تواصل عائلي والمجتمع</b><small>منشورات • أصدقاء • شات • بث مباشر</small></div>
+ <div class="d d2" data-go="soon" data-n="الفيديوهات"><span>🎬</span><b>فيديوهات للكبار والأطفال</b><small>ريلز • شورتز • فايبز • بث مباشر • يوتيوب</small></div>
+ <div class="d d3" data-go="soon" data-n="سوق العائلة"><b>شورى خير</b><span>🛒</span><b>سوق العائلة والمجتمع</b><small>بيع • شراء • ترويج نافع • محلي وعالمي</small></div>
+ <div class="d d4" data-go="soon" data-n="شفاء العائلة"><b>البيت السعيد</b><b>شفاء العائلة <span>🥗</span></b><b>تغذية • صحة • جمال</b><small>وصفات • طب • عناية</small></div>
+ <div class="d d5" data-go="soon" data-n="علوم نافعة"><b>📖 علوم نافعة 🚀 كتب وأوراق 📖</b><b>ثقافة • علوم • تكنولوجيا • ستوديو ذكاء AI</b><small>تعلّم • اكتشاف • ابتكار</small></div></div></div>
+<div class="scr" id="home"></div><div class="scr" id="profile"></div><div class="scr" id="search"></div><div class="scr" id="soon"></div>
+</div></div>
+<button class="hd hr" data-dr="r">&lt;</button><button class="hd hl" data-dr="l">&gt;</button><button class="hd hb" data-dr="b">^</button>
+<div id="ov"></div><div id="sh"></div><div id="rx"></div><div id="tt"></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const ST=(k,v)=>{try{return v===undefined?localStorage.getItem(k):v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
+const STAFF={'sunatechno@familylovebook.com':{n:'محمد سنه تكنولوجي',g:'',p:['الدعم التقني','التطوير البرمجي','إدارة السحابات','مراجعة المحتوى']}};
+const AST=[['المساعد 1','on'],['المساعد 2','on'],['المساعد 3','wait'],['المساعد 4','wait'],['المساعد 5','wait']].map(x=>({n:x[0],s:x[1],url:''}));
+const ADM={'s.i.q@familylovebook.com':'المشرف الأساسي الأعلى والمؤسس (S.I.Q)','adminfamilylovebook@familylovebook.com':'الإدارة العامة والتحكم','sunatechno@familylovebook.com':'الدعم التقني والتطوير البرمجي','managerhub@familylovebook.com':'إدارة الأبواب الخمسة والمشاريع','finance@familylovebook.com':'إدارة السوق والترويج والمحافظ','safety@familylovebook.com':'الأمان والخصوصية ومحتوى الأطفال','gabysteragent@familylovebook.com':'الموظف المشرف المساعد (Gaby Ster)'};
+const L={ar:{vq:'زيادة خيرات وبركة — الماضي والحاضر',e:'البريد الإلكتروني',p:'كلمة المرور',go:'دخول',fg:'نسيت كلمة المرور؟',nw:'أنشئ حساباً جديداً',bad:'البيانات غير صحيحة'},
+en:{vq:'Blessings and Abundance — Past & Present',e:'Email',p:'Password',go:'Login',fg:'Forgot password?',nw:'Create new account',bad:'Invalid details'},
+tr:{vq:'Bereket ve Hayır — Geçmiş ve Bugün',e:'E-posta',p:'Şifre',go:'Giriş',fg:'Şifremi unuttum?',nw:'Yeni hesap oluştur',bad:'Bilgiler hatalı'},
+de:{vq:'Segen und Fülle — Gestern und Heute',e:'E-Mail',p:'Passwort',go:'Anmelden',fg:'Passwort vergessen?',nw:'Neues Konto erstellen',bad:'Ungültige Angaben'},
+fr:{vq:'Bénédiction et abondance — Hier et aujourd’hui',e:'E-mail',p:'Mot de passe',go:'Connexion',fg:'Mot de passe oublié ?',nw:'Créer un compte',bad:'Données incorrectes'}};
+const D={'زيادة خيرات وبركة':'Blessings & Abundance|Bereket ve Hayır|Segen und Fülle|Bénédiction et abondance','اسأل':'Ask|Sor|Fragen|Demander','هاتف المحبة':'Love Phone|Sevgi Telefonu|Liebes-Telefon|Téléphone','إرسال':'Send|Gönder|Senden|Envoyer','بركة خيرات':'Blessings & Goodness|Bereket ve Hayır|Segen und Gutes|Bénédiction et bien','الماضي والحاضر':'Past & Present|Geçmiş ve Bugün|Gestern und Heute|Hier et aujourd’hui',
+'سعادة • أخلاق':'Happiness • Ethics|Mutluluk • Ahlak|Glück • Werte|Bonheur • Morale','تواصل عائلي والمجتمع':'Family & Community|Aile ve Toplum|Familie & Gemeinschaft|Famille et communauté',
+'منشورات • أصدقاء • شات • بث مباشر':'Posts • Friends • Chat • Live|Gönderiler • Arkadaşlar • Sohbet • Canlı|Beiträge • Freunde • Chat • Live|Posts • Amis • Chat • Direct',
+'فيديوهات للكبار والأطفال':'Videos for adults & kids|Büyükler ve çocuklar için video|Videos für Groß und Klein|Vidéos adultes et enfants','شورى خير':'Good Counsel|Hayırlı Şûra|Guter Rat|Bon conseil',
+'سوق العائلة والمجتمع':'Family & Community Market|Aile ve Toplum Pazarı|Familienmarkt|Marché familial','بيع • شراء • ترويج نافع • محلي وعالمي':'Sell • Buy • Useful promotion • Local & global|Sat • Al • Faydalı tanıtım • Yerel ve küresel|Verkaufen • Kaufen • Werbung • Lokal & weltweit|Vendre • Acheter • Promotion • Local et mondial',
+'البيت السعيد':'Happy Home|Mutlu Yuva|Glückliches Zuhause|Maison heureuse','شفاء العائلة':'Family Healing|Aile Şifası|Familienheilung|Guérison familiale','تغذية • صحة • جمال':'Nutrition • Health • Beauty|Beslenme • Sağlık • Güzellik|Ernährung • Gesundheit • Schönheit|Nutrition • Santé • Beauté',
+'علوم نافعة':'Useful Sciences|Faydalı Bilimler|Nützliche Wissenschaft|Sciences utiles','كتب وأوراق':'Books & Papers|Kitaplar|Bücher & Papiere|Livres et articles','ثقافة • علوم • تكنولوجيا • ستوديو ذكاء AI':'Culture • Science • Tech • AI Studio|Kültür • Bilim • Teknoloji • AI Stüdyosu|Kultur • Wissenschaft • Technik • KI-Studio|Culture • Sciences • Tech • Studio IA',
+'تعلّم • اكتشاف • ابتكار':'Learn • Discover • Innovate|Öğren • Keşfet • Yenilik|Lernen • Entdecken • Erfinden|Apprendre • Découvrir • Innover',
+'الرئيسية':'Home|Ana sayfa|Start|Accueil','الأصدقاء':'Friends|Arkadaşlar|Freunde|Amis','الشورى':'Counsel|Şûra|Rat|Conseil','السوق':'Market|Pazar|Markt|Marché','إعجاب':'Like|Beğen|Gefällt|J’aime','تعليق':'Comment|Yorum|Kommentar|Commenter','تقييم':'Rate|Puan|Bewerten|Noter','مشاركة':'Share|Paylaş|Teilen|Partager','نشر':'Post|Paylaş|Posten|Publier',
+'الأحدث':'Recent|En yeni|Neueste|Récent','عرض الكل':'See all|Tümünü gör|Alle ansehen|Tout voir','قريباً':'Coming soon|Yakında|Demnächst|Bientôt','إنشاء منشور':'Create post|Gönderi oluştur|Beitrag erstellen|Créer une publication','نشر تحديث حالة':'Post a status update|Durum paylaş|Status posten|Publier un statut',
+'بث مباشر':'Live|Canlı yayın|Live|Direct','صورة':'Photo|Fotoğraf|Foto|Photo','ريلز':'Reels|Reels|Reels|Reels','مناسبة':'Event|Etkinlik|Ereignis|Événement','التفاصيل الشخصية':'Personal details|Kişisel bilgiler|Persönliche Angaben|Détails personnels',
+'لوحة المعلومات':'Dashboard|Panel|Dashboard|Tableau de bord','إضافة إلى القصة':'Add to story|Hikâyeye ekle|Zur Story|Ajouter à l’histoire','الكل':'All|Tümü|Alle|Tout','الصور':'Photos|Fotoğraflar|Fotos|Photos','تسجيل الخروج':'Log out|Çıkış yap|Abmelden|Déconnexion',
+'اللغات والألوان':'Languages & colors|Diller ve renkler|Sprachen & Farben|Langues et couleurs','الأقسام الخمسة':'The five doors|Beş kapı|Die fünf Türen|Les cinq portes','مكبّر كبار السن':'Senior magnifier|Büyüteç|Lupe für Senioren|Loupe seniors','التعليقات':'Comments|Yorumlar|Kommentare|Commentaires',
+'مشاركة الآن':'Share now|Şimdi paylaş|Jetzt teilen|Partager','مشاركة في':'Share to|Paylaş:|Teilen in|Partager sur','قصة':'Story|Hikâye|Story|Histoire','المجموعات':'Groups|Gruplar|Gruppen|Groupes','نسخ الرابط':'Copy link|Bağlantıyı kopyala|Link kopieren|Copier le lien','المزيد':'More|Daha fazla|Mehr|Plus',
+'من الذي يمكنه رؤية منشورك؟':'Who can see your post?|Gönderini kimler görebilir?|Wer kann deinen Beitrag sehen?|Qui peut voir votre publication ?','عام':'Public|Herkese açık|Öffentlich|Public','العائلة':'Family|Aile|Familie|Famille','الأصدقاء':'Friends|Arkadaşlar|Freunde|Amis','أنا فقط':'Only me|Sadece ben|Nur ich|Moi uniquement',
+'ترويج المنشور':'Promote post|Gönderiyi öne çıkar|Beitrag bewerben|Promouvoir','تعديل الملف الشخصي':'Edit profile|Profili düzenle|Profil bearbeiten|Modifier le profil','حذف':'Delete|Sil|Löschen|Supprimer','إضافة صديق':'Add friend|Arkadaş ekle|Freund hinzufügen|Ajouter un ami',
+'بحث...':'Search...|Ara...|Suchen...|Rechercher...','اكتب تعليقاً...':'Write a comment...|Yorum yaz...|Kommentar schreiben...|Écrire un commentaire...','الاسم الكامل':'Full name|Ad soyad|Vollständiger Name|Nom complet','رقم الهاتف':'Phone number|Telefon numarası|Telefonnummer|Téléphone','ابدأ الآن':'Start now|Şimdi başla|Jetzt starten|Commencer',
+'هاتف الإنسانية والمحبة':'Humanity & Love Phone|İnsanlık ve Sevgi Telefonu|Telefon der Menschlichkeit|Téléphone Humanité & Amour','توجيه وإرشاد الإدارة':'Admin guidance|Yönetim rehberi|Hinweis der Verwaltung|Conseil de l’administration','حسابي':'My account|Hesabım|Mein Konto|Mon compte','إشعارات':'Notifications|Bildirimler|Mitteilungen|Notifications','الإشعارات':'Notifications|Bildirimler|Mitteilungen|Notifications'};
+function tx(r){if(!(lang in L))return ctx(r);const i=['en','tr','de','fr'].indexOf(lang),w=document.createTreeWalker(r||document.body,NodeFilter.SHOW_TEXT);let n;
+ while(n=w.nextNode()){if(n.parentNode.tagName=='SCRIPT'||n.parentNode.tagName=='STYLE')continue;if(n.__o==null)n.__o=n.nodeValue;const m=n.__o.match(/^(\s*[^\p{L}\s]*\s*)(.*?)(\s*)$/su),t=m&&D[m[2]];n.nodeValue=(i>=0&&t)?m[1]+t.split('|')[i]+m[3]:n.__o}
+ (r||document.body).querySelectorAll('[placeholder]').forEach(e=>{if(e.__p==null)e.__p=e.placeholder;const t=D[e.__p];e.placeholder=(i>=0&&t)?t.split('|')[i]:e.__p})}
+let S=['login'],HOK=true;const hs=(m,st,u)=>{try{history[m](st,'',u)}catch(e){HOK=false}};
+let lang=ST('flb_l')||'ar',U=ST('flb_u'),zs=0,cur='login';
+function T(k){return(L[lang]||L.ar)[k]}
+function applyL(){document.documentElement.dir=RTL.includes(lang)?'rtl':'ltr';$('#lb').setAttribute('data-nt','');
+ $('#lb').innerHTML=['fr','de','tr','en','ar'].map(l=>`<button class="pill ${l==lang?'on':''}" data-l="${l}">${l.toUpperCase()}</button>`).join(' ');
+ $('#vq').textContent=T('vq');$('#le').textContent=T('e');$('#lp').textContent=T('p');$('#go').textContent=T('go');$('#fg').textContent=T('fg');$('#nw').textContent=T('nw');ST('flb_l',lang);tx()}
+$('#dt').innerHTML=['#ffd54f','#d1b3ff','#ff9ec4','#ffffff','#1b4da1','#1a1a1a','#c5e8a0'].map((c,i)=>`<i data-t="${i+1}" style="background:${c}"></i>`).join('');
+function theme(n){document.body.className='t'+n;ST('flb_t',n)}theme(ST('flb_t')||1);
+function show(n,push=true){cur=n;$$('.scr').forEach(s=>s.classList.toggle('on',s.id==n));$('#hd').style.display=(n=='login'||n=='doors')?'':'none';$('.mid').style.display=n=='doors'?'':'none';
+ $('.hb').style.display=$('.hr').style.display=$('.hl').style.display=n=='login'?'none':'';
+ if(push){S.push(n);hs('pushState',{s:n},'#'+n)}$('#'+n).scrollTop=0;tx()}
+addEventListener('popstate',e=>{const s=e.state&&e.state.s;S.pop();if(!U){S=['login'];show('login',false)}else if(s&&s!='login')show(s,false);else{S=['doors'];show('doors',false);hs('pushState',{s:'doors'},'#doors')}});
+function toast(t){const e=$('#tt');e.textContent=t;e.style.display='block';tx(e);setTimeout(()=>e.style.display='none',1800)}
+function sheet(h,side){$('#sh').className=side?'sd':'';$('#sh').style.cssText=side=='r'?'display:block;right:0;left:auto':side=='l'?'display:block;left:0;right:auto':'display:block';$('#sh').innerHTML=h;$('#ov').style.display='block';tx($('#sh'))}
+function close(){$('#sh').style.display=$('#ov').style.display=$('#rx').style.display='none'}
+const it=(i,t,s,c,a)=>`<div class="it ${c||''}" data-a="${a||''}"><span>${i}</span><div>${t}${s?`<small>${s}</small>`:''}</div></div>`;
+function login(){const e=$('#em').value.trim().toLowerCase(),p=$('#pw').value;
+ if(!/^\S+@\S+\.\S+$/.test(e)||p.length<6){$('#er').textContent=T('bad');return}
+ U=e;ST('flb_u',e);$('#er').textContent='';show('doors')}
+const PR={'🌍':'عام','👨‍👩‍👧‍👦':'العائلة','👥':'الأصدقاء','🚫':'الجميع باستثناء...','🔒':'أنا فقط'};
+const P=[{a:'توجيه وإرشاد الإدارة',av:'🛡️',t:'الآن',pr:'🌍',x:'أهلاً بكم في Family love book. بيتٌ دافئ لأسرتكم: حب • سلامة • صحة • قوة • شفاء 🌺',adm:1},
+{a:'مطعم حمد',av:'🍳',t:'3 س',pr:'🌍',x:'ابدأ يومك بطريقة غير عادية ☕ فطورنا المفتوح يجمع كل الأصناف اللي تحبها من الريوك العراقي. بعقوبة شارع خريسان بالقرب من الجامع... عرض المزيد',m:'▶',ad:1},
+{a:'أم صالح',av:'👩',t:'5 س',pr:'👨‍👩‍👧‍👦',x:'وصفة اليوم: شوربة العدس بالليمون، تدفئ البيت وتقوّي الجسم 🥣'}];
+function post(p,i){return`<div class="c" data-i="${i}"><div class="ph"><div class="av on1">${p.av}</div><div style="flex:1"><b data-nt>${p.a}</b> ${p.adm?'<span class="bd">توجيه وإرشاد الإدارة</span>':''}<br><small>${p.t} • ${p.pr}</small></div><a data-a="pm" style="font-size:1.4em;cursor:pointer">⋯</a></div>
+<p style="margin:8px 0">${p.x}</p>${p.m?`<div class="md">${p.m}</div>`:''}${p.ad?'<button class="pill" data-a="promo">📢 ترويج المنشور</button>':''}
+<small style="opacity:.7;display:block;margin:6px 0">${p.r||0} ${p.e||'🌹'} • ${p.s?'⭐'.repeat(p.s):'قيّم المنشور'}</small>
+<div class="bar"><button data-a="lk">🌹 إعجاب</button><button data-a="cm">💬 تعليق</button><button data-a="st">⭐ تقييم</button><button data-a="sh">↪️ مشاركة</button></div></div>`}
+function composer(){return`<div class="c"><div class="ph"><div class="av on1">👤</div><input data-a="cp" readonly placeholder="نشر تحديث حالة" style="margin:0;border-radius:20px"><span>🖼️</span></div>
+<div class="bar" style="margin-top:8px"><button data-a="live">🎥 بث مباشر</button><button data-a="cp">🖼️ صورة</button><button data-a="cp">🎬 ريلز</button><button data-a="cp">🚩 مناسبة</button></div></div>`}
+function nav(t,r){return`<div class="nb"><a data-go="back">›</a><h3${U&&t==U.split('@')[0]?' data-nt':''}>${t}</h3>${r||''}</div>`}
+function home(){$('#home').innerHTML=nav('الرئيسية','<a data-a="cp">＋</a><a data-a="live">🎥</a><a data-go="search">🔍</a><a data-a="nt">🔔</a><a data-a="inb">✉️</a><a data-a="ph">📞</a><a data-go="profile">👤</a>')
+ +`<div class="tabs" style="overflow-x:auto"><span class="on">الرئيسية</span><span data-go="search">الأصدقاء</span><span>🎬</span><span data-a="live">🔴</span><span data-go="soon" data-n="مجتمعات الشورى">الشورى</span><span data-go="soon" data-n="السوق العائلي">السوق</span></div>`
+ +composer()+`<div class="st"><div data-a="live">＋<br>قصة / بث</div><div>🔴 بث جارٍ</div><div>قصة العائلة</div></div>`+P.map(post).join('')}
+function profile(){const n=U?U.split('@')[0]:'حسابي';$('#profile').innerHTML=nav(n,'<a data-a="pe">✏️</a><a data-go="search">🔍</a><a data-a="pd">⋯</a>')
+ +`<div class="cv"><button class="ib" data-a="cvm" style="position:absolute;bottom:8px;left:8px;border-radius:50%">📷</button></div>
+ <div class="av pf" data-a="avm">👤<button class="ib" style="position:absolute;bottom:0;left:0;border-radius:50%;padding:3px 6px">📷</button></div>
+ <div style="text-align:center"><span class="bd" style="background:#fff;color:#333;border:1px solid #ccc">شارك ملاحظة...</span><h2 data-nt>${n}</h2>
+ <p style="opacity:.8">89 المتابعين • 166 يتابع • 2 المنشورات • 0 ⭐</p><p>سعادة • اخلاق • شورى • سلامة • خيرات إنسانية</p><p><small>${ADM[U]?'🛡️ '+ADM[U]:'💼 منشئ محتوى رقمي'}</small></p></div>
+ <div class="row"><button class="btn" style="background:var(--bl);color:#fff" data-a="soon2">لوحة المعلومات</button><button class="btn" style="background:#0002;color:var(--tx)" data-a="cp">＋ إضافة إلى القصة</button></div>
+ <div class="tabs"><span class="on">الكل</span><span>فيديو: ريلز • شورتز • فايبز</span><span>بث مباشر 🔴</span><span>الصور</span></div>
+ <div class="c"><div class="row"><b>التفاصيل الشخصية</b><a data-a="pe">✏️</a></div><p>🏠 العراق</p><p>🎂 12 أغسطس 1973</p><p>💞 متزوج</p><p>⚧ ذكر</p></div>
+ <div class="c"><div class="row"><b>الأصدقاء</b><a data-go="search" style="color:var(--bl)">عرض الكل</a></div><div class="row">${['ماريا','كلير','فيكتوريا','ليندا'].map(x=>`<div style="text-align:center"><div class="av on1" style="width:58px;height:58px">🧑</div><small>${x}</small></div>`).join('')}</div></div>`
+ +composer()+post(P[2],2)}
+function search(){const r=['Amine Sul','Abdoalah Ceceli','Laura Holland','Noor Alkadi'];$('#search').innerHTML=`<div class="nb"><a data-go="back">›</a><input placeholder="بحث..." style="margin:0;border-radius:20px"></div>
+ <div class="row"><b>الأحدث</b><a style="color:var(--bl)">عرض الكل</a></div>`+r.map(x=>`<div class="ph" style="padding:8px 0"><div class="av on1">🧑</div><div style="flex:1"><b>${x}</b><br><small>صديق واحد مشترك</small></div><a data-a="sm" data-n="${x}" style="font-size:1.4em">⋯</a></div>`).join('')}
+function soon(n){$('#soon').innerHTML=nav(n)+`<div class="c" style="text-align:center;padding:40px 10px"><h2>🌺 قريباً</h2><p>هذا الباب يُبنى كسحابة مستقلة، وسنربطه في الخطوة القادمة.</p></div>`}
+function share(){sheet(`<div class="c"><div class="ph"><div class="av">👤</div><div><b data-nt>${U||'حسابي'}</b><br><select id="pv">${Object.entries(PR).map(([k,v])=>`<option>${k} ${v}</option>`).join('')}</select></div></div><input placeholder="قل شيئاً عن هذا..."><button class="btn" data-a="shn" style="background:var(--bl);color:#fff">مشاركة الآن</button></div>
+ <b>مشاركة في</b><div class="g" style="grid-template-columns:repeat(3,1fr)">${[['⭕','قصة'],['👥','المجموعات'],['🧑‍🤝‍🧑','ملف صديق'],['📞','هاتف الإنسانية والمحبة'],['💬','واتساب','wa'],['✉️','الرسائل'],['🔗','نسخ الرابط','cl'],['⋯','المزيد','mr']].map(x=>`<div class="it" data-a="${x[2]||'shn'}" style="flex-direction:column;text-align:center;font-size:.8em"><span style="font-size:1.8em">${x[0]}</span>${x[1]}</div>`).join('')}</div>`)}
+function more(){const u=location.href;sheet(it('🔗','نسخ الرابط المباشر','','','cl')+it('💬','واتساب','','','wa')+it('✈️','تيليجرام','','','tg')+it('📘','فيسبوك','','','fb')+it('📷','إنستغرام • سناب • تيك توك • X','','','mr')+it('✉️','البريد • SMS • بلوتوث','','','mr'))}
+function nativeShare(){const d={title:'Family love book',text:'📚❤️ Family love book ❤️📚',url:location.href};if(navigator.share)navigator.share(d).catch(()=>{});else cl()}
+function cl(){try{navigator.clipboard.writeText(location.href)}catch(e){}toast('تم نسخ الرابط')}
+function privacy(){sheet('<b>من الذي يمكنه رؤية منشورك؟</b>'+Object.entries(PR).map(([k,v])=>it(k,v,'','','pvs')).join(''))}
+function pmenu(){sheet(it('🔕','إيقاف الإشعارات لهذا المنشور')+it('🔖','حفظ مقطع ريلز / شورتز / فايبز / المنشور')+it('↪️','مشاركة','','','sh')+it('💬','من الذي يمكنه التعليق على منشورك؟')+it('🌍','تعديل الخصوصية','','','pv')+it('📢','ترويج المنشور / إنشاء إعلان نافع','','','promo')+it('🗄️','نقل إلى الأرشيف')+it('🗑️','نقل إلى سلة المهملات','يتم حذف العناصر بعد 30 يوماً','red')+it('✏️','تعديل المنشور')+it('📋','حفظ الرابط ونسخه','','','cl'))}
+function drawer(s){const l=s=='r'?['🏠 الرئيسية|doors','👨‍👩‍👧‍👦 تواصل عائلي|home','🎬 فيديوهات|soon','🛒 السوق|soon','🥗 شفاء العائلة|soon','📖 علوم نافعة|soon']:null;
+ if(s=='b')return sheet(it('📞','هاتف الإنسانية والمحبة','','','ph')+it('🔔','الإشعارات','','','nt')+it('🎥','بث مباشر','','','live')+'<div class="row" data-nt>'+Object.keys(L).map(k=>`<button class="pill" data-l="${k}">${k.toUpperCase()}</button>`).join('')+'</div><div class="dots">'+$('#dt').innerHTML+'</div>'+it('🚪','تسجيل الخروج','','red','out'));
+ if(s=='r')return sheet('<b>الأقسام الخمسة</b>'+l.map(x=>{const[a,b]=x.split('|');return`<div class="it" data-go="${b}" data-n="${a}">${a}</div>`}).join(''),'r');
+ sheet('<b>اللغات والألوان</b><div class="row">'+Object.keys(L).map(k=>`<button class="pill" data-l="${k}">${k.toUpperCase()}</button>`).join('')+'</div><div class="dots">'+$('#dt').innerHTML+'</div>'+it('📤','رفع ملف أو رابط','','','up')+it('✉️','الرسائل الشخصية','','','inb')+(ADM[U]?it('🛡️','لوحة الإدارة','','','adm'):'')+it('🌐','لغات أخرى','','','lgs')+it('🔍','مكبّر كبار السن','','','zm')+it('🚪','تسجيل الخروج','','red','out'),'l')}
+function react(e,i){const rx=$('#rx'),b=e.target.getBoundingClientRect();rx.innerHTML=['🌹','👍','❤️','🤗','😂','😮','😢','😡'].map(x=>`<span data-e="${x}" data-i="${i}">${x}</span>`).join(' ');rx.style.cssText='display:flex;left:8px;right:8px;top:'+Math.max(60,b.top-60)+'px'}
+const RTL=['ar','fa','ur','he','ku'];
+const MSG_URL='',AUTH_URL='',PHONE_URL='';const SB_URL='https://kknrrpdodzurtwpektjg.supabase.co',SB_KEY='sb_publishable_Po-I243nezt1o1UnaOjowA_MsMFoado';/* المفتاح publishable عام بطبيعته. المفتاح السري يبقى في الخادم فقط */
+const TEL_URL='https://mstcjyhqcdjwbgqqncfx.supabase.co',TEL_KEY='sb_publishable_RMXYDxN5Sn1YrcmPXj8hOQ_Dx0UqVl8';/* مشروع الهاتف والترجمة المستقل: مفتاح عام فقط */
+const CLOUD={name:'',preset:''};/* Cloudinary: اسم السحابة وunsigned preset (عامّان). لا تضع API secret هنا */
+const STORE=[{n:'cloudinary',t:'صور وأغلفة',ok:()=>CLOUD.name&&CLOUD.preset},{n:'supabase',t:'family-love-files',ok:()=>!!ST('flb_tok')},{n:'public',t:'رابط عام (Hugging Face / MediaFire)',ok:()=>true},{n:'mega',t:'احتياط وملفات كبيرة (يدوي)',standby:1,ok:()=>true}];/* TeraBox مستبعد نهائياً */
+const HDR=()=>{const h={'Content-Type':'application/json',apikey:SB_KEY},k=ST('flb_byok');if(k){h['x-user-key']=k;h['x-user-provider']=ST('flb_byokp')||'groq'}return h};/* هذه الروابط العامة فقط. لا تضع هنا أي مفتاح سري (service_role / مفاتيح النماذج): مكانها الخادم الوسيط */
+const THDR=()=>({...HDR(),apikey:TEL_KEY});
+const TR_URL=TEL_URL+'/functions/v1/ai';/* رابط خادم الترجمة السحابي (متوافق مع LibreTranslate: POST {q:[..],source,target} ويرجع {translatedText:[..]}). فارغ = غير مفعّل */
+const CLG=[['ur','اردو'],['he','עברית'],['ku','Kurdî'],['es','Español'],['it','Italiano'],['pt','Português'],['ru','Русский'],['nl','Nederlands'],['pl','Polski'],['uk','Українська'],['hi','हिन्दी'],['bn','বাংলা'],['id','Indonesia'],['ms','Melayu'],['sw','Kiswahili'],['zh','中文'],['ja','日本語'],['ko','한국어'],['vi','Tiếng Việt'],['th','ไทย'],['el','Ελληνικά'],['sv','Svenska'],['ro','Română'],['cs','Čeština'],['hu','Magyar'],['bg','Български'],['sr','Srpski'],['hr','Hrvatski'],['az','Azərbaycan'],['tl','Filipino'],['am','አማርኛ'],['so','Soomaali'],['ha','Hausa'],['sq','Shqip']];
+CLG.push(...'af:Afrikaans,be:Беларуская,bs:Bosanski,ca:Català,da:Dansk,et:Eesti,eu:Euskara,fi:Suomi,gl:Galego,ka:ქართული,gu:ગુજરાતી,ht:Kreyòl,hy:Հայերեն,is:Íslenska,ga:Gaeilge,kn:ಕನ್ನಡ,kk:Қазақша,km:ខ្មែរ,ky:Кыргызча,lo:ລາວ,lv:Latviešu,lt:Lietuvių,lb:Lëtzebuergesch,mk:Македонски,mg:Malagasy,ml:മലയാളം,mt:Malti,mi:Māori,mr:मराठी,mn:Монгол,my:မြန်မာ,ne:नेपाली,no:Norsk,ny:Chichewa,or:ଓଡ଼ିଆ,ps:پښتو,pa:ਪੰਜਾਬੀ,si:සිංහල,sk:Slovenčina,sl:Slovenščina,sd:سنڌي,su:Basa Sunda,tg:Тоҷикӣ,ta:தமிழ்,te:తెలుగు,tk:Türkmen,uz:Oʻzbek,cy:Cymraeg,xh:isiXhosa,yi:ייִדיש,yo:Yorùbá,zu:isiZulu,jv:Basa Jawa,ig:Igbo,sn:chiShona,rw:Kinyarwanda,lg:Luganda,ti:ትግርኛ,wo:Wolof,ln:Lingála,om:Oromoo,ug:ئۇيغۇرچە,tt:Татарча,la:Latina,eo:Esperanto,co:Corsu,fy:Frysk,gd:Gàidhlig,haw:ʻŌlelo Hawaiʻi,hmn:Hmoob,st:Sesotho,sm:Gagana Samoa,ceb:Cebuano'.split(',').map(x=>x.split(':')));
+CLG.push(['fa','فارسی']);/* الفارسية في آخر القائمة */
+let CC={};
+async function ctx(r){r=r||document.body;const m=CC[lang]=CC[lang]||{},w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT),need=new Set(),ns=[];let n;
+ while(n=w.nextNode()){const pt=n.parentNode;if(pt.tagName=='SCRIPT'||pt.tagName=='STYLE'||pt.closest('[data-nt]'))continue;if(n.__o==null)n.__o=n.nodeValue;const t=n.__o.trim();if(!t||!/\p{L}/u.test(t))continue;ns.push([n,t]);if(m[t]==null)need.add(t)}
+ ns.forEach(([n,t])=>{n.nodeValue=m[t]!=null?n.__o.replace(t,()=>m[t]):n.__o});
+ if(!need.size||!TR_URL||ST('flb_tc')!='1')return;
+ const q=[...need].slice(0,100);
+ try{const j=await(await fetch(TR_URL,{method:'POST',headers:THDR(),body:JSON.stringify({q,source:'auto',target:lang,format:'text'})})).json(),a=j.translatedText||[];q.forEach((t,i)=>{m[t]=a[i]||t});ctx(r)}catch(e){toast('تعذّر الاتصال بخدمة الترجمة')}}
+const lli=q=>CLG.filter(x=>!q||(x[1]+x[0]).toLowerCase().includes(q.toLowerCase())).map(x=>`<div class="it" data-cl="${x[0]}"><span>🌐</span>${x[1]} <small>${x[0]}</small></div>`).join('');
+function langs(){sheet('<b>🌐 اللغات</b><div class="row" data-nt>'+Object.keys(L).map(k=>`<button class="pill ${k==lang?'on':''}" data-l="${k}">${k.toUpperCase()}</button>`).join('')+'</div><small>اللغات الخمس سريعة ومباشرة، وبقية اللغات عبر الترجمة السحابية.</small><input id="lq" placeholder="ابحث عن لغة..."><div id="ll" data-nt>'+lli('')+'</div>')}
+function pickL(c){if(!TR_URL){sheet('<b>🌐 الترجمة السحابية</b><p>الخدمة غير مفعّلة بعد. ضع رابط الخادم الوسيط في المتغير TR_URL داخل الكود لتفعيل اللغات الواسعة.</p>');return}
+ if(ST('flb_tc')=='1')return setL(c);
+ sheet('<b>🔒 موافقة الترجمة السحابية</b><p>للترجمة إلى هذه اللغة تُرسل نصوص الصفحة الظاهرة إلى خدمة ترجمة سحابية. لا نرسل كلمات المرور ولا البريد ولا اسم حسابك. هل توافق؟</p><button class="btn" data-a="tok" data-c="'+c+'">موافق وترجم</button><a class="lk" data-a="tno">إلغاء</a>')}
+function setL(c){lang=c;applyL();close()}
+document.addEventListener('input',e=>{if(e.target.id=='lq')$('#ll').innerHTML=lli(e.target.value)});
+const MS=()=>{try{return JSON.parse(ST('flb_msgs')||'{}')}catch(e){return{}}};
+function admin(){if(!ADM[U])return toast('للإدارة فقط');
+ sheet('<b>🛡️ لوحة الإدارة</b>'+Object.entries(ADM).map(([e,r])=>{const t=STAFF[e];return`<div class="c" data-nt><b>${t?esc(t.n):esc(e)}</b><br><small>${esc(e)}</small><br><small>${r}</small>${t?'<br><small>الصلاحيات: '+t.p.join(' • ')+'</small><br><small>Gmail: '+(t.g?esc(t.g):'يُضاف هنا')+'</small>':''}</div>`}).join('')+'<b>🤖 المساعدون الخمسة</b>'+AST.map(a=>`<div class="c" data-nt>${a.s=='on'?'🟢 نشط':'🟡 بانتظار'} — ${esc(a.n)}<br><small>السحابة: ${a.url?'مربوطة':'غير مربوطة بعد'}</small></div>`).join(''))}
+function inbox(){const m=MS();sheet('<b>✉️ الرسائل الشخصية 🔒</b><br><small>نسخة تجريبية على جهازك. التشفير الحقيقي بين الأعضاء يتطلب الخادم (MSG_URL).</small>'+['Amine Sul','Noor Alkadi','Laura Holland'].map(n=>`<div class="it" data-a="thr" data-n="${n}"><span>🔒</span><div data-nt>${n}<small>${esc(((m[n]||[]).slice(-1)[0]||{}).t||'—')}</small></div></div>`).join(''))}
+function thr(n){const m=MS();sheet(`<b data-nt>🔒 ${esc(n)}</b><div id="th" data-nt style="min-height:120px">${(m[n]||[]).map(x=>`<div class="c" style="${x.me?'margin-inline-start:30%':'margin-inline-end:30%'}">${esc(x.t)}</div>`).join('')}</div><div class="row"><input id="mi" placeholder="اكتب رسالة..." style="margin:0"><button class="ib" data-a="msd" data-n="${esc(n)}">إرسال</button></div>`)}
+function msd(n){const v=$('#mi').value.trim();if(!v)return;const m=MS();(m[n]=m[n]||[]).push({me:1,t:v});ST('flb_msgs',JSON.stringify(m));if(MSG_URL)fetch(MSG_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({to:n,t:v})}).catch(()=>{});thr(n)}
+const nz=x=>String(x||'').trim().toLowerCase();
+function reg(){sheet('<b>أنشئ حساباً جديداً</b><input id="rn" placeholder="الاسم"><input id="re" type="email" placeholder="البريد (Gmail)"><small>تاريخ الميلاد</small><input id="rb" type="date"><input id="rc" placeholder="المدينة"><input id="rj" placeholder="المهنة"><button class="btn" data-a="rgo">حفظ</button>')}
+function rgo(){const d={e:nz($('#re').value),b:$('#rb').value,c:nz($('#rc').value),j:nz($('#rj').value)};if(!/^\S+@\S+\.\S+$/.test(d.e)||!d.b||!d.c||!d.j)return toast('أكمل البيانات');ST('flb_prof',JSON.stringify(d));if(AUTH_URL)fetch(AUTH_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({act:'register',...d})}).catch(()=>{});close();toast('تم حفظ بيانات التحقق')}
+function vfy(){sheet('<b>🔐 تحقق احتياطي</b><br><small>إن تأخرت رسالة Gmail أدخل بيانات تسجيلك.</small><input id="ve" type="email" placeholder="البريد"><input id="vb" type="date"><input id="vc" placeholder="المدينة"><input id="vj" placeholder="المهنة"><button class="btn" data-a="vgo">تحقق</button>')}
+function okv(e){close();U=e;ST('flb_u',e);show('doors')}
+async function vgo(){const d={p_email:nz($('#ve').value),p_birth:$('#vb').value,p_city:nz($('#vc').value),p_job:nz($('#vj').value)};try{const r=await fetch(SB_URL+'/rest/v1/rpc/request_backup_verification',{method:'POST',headers:HDR(),body:JSON.stringify(d)});if(!r.ok)throw 0;close();toast('استُلم طلبك وسيراجعه المشرف ويرسل لك رابط الدخول')}catch(e){toast('تعذّر الاتصال')}}
+async function gmv(){const e=nz($('#em').value);if(!/^\S+@\S+\.\S+$/.test(e))return toast('أدخل بريدك أولاً');try{const r=await fetch(SB_URL+'/auth/v1/otp',{method:'POST',headers:HDR(),body:JSON.stringify({email:e,create_user:true})});if(!r.ok)throw 0;sheet('<b>✉️ أدخل الرمز المرسل إلى بريدك</b><input id="oc" inputmode="numeric" placeholder="الرمز"><button class="btn" data-a="ocv" data-e="'+esc(e)+'">تأكيد</button>')}catch(x){toast('تعذّر إرسال الرمز، جرّب التحقق الاحتياطي')}}
+async function ocv(e){try{const r=await fetch(SB_URL+'/auth/v1/verify',{method:'POST',headers:HDR(),body:JSON.stringify({type:'email',email:e,token:$('#oc').value.trim()})}),j=await r.json();if(!r.ok||!j.access_token)throw 0;ST('flb_tok',j.access_token);let p=null;try{p=JSON.parse(ST('flb_prof')||'null')}catch(x){}
+ if(p)fetch(SB_URL+'/rest/v1/profiles',{method:'POST',headers:{...HDR(),Authorization:'Bearer '+j.access_token,Prefer:'resolution=merge-duplicates'},body:JSON.stringify({id:j.user.id,birth:p.b,city:p.c,job:p.j})}).catch(()=>{});okv(e)}catch(x){toast('الرمز غير صحيح')}}
+const idb=(m,f)=>new Promise(r=>{const q=indexedDB.open('flb',1);q.onupgradeneeded=()=>q.result.createObjectStore('chat',{autoIncrement:true});q.onsuccess=()=>{const t=q.result.transaction('chat',m),x=f(t.objectStore('chat'));t.oncomplete=()=>r(x&&x.result);t.onerror=()=>r()};q.onerror=()=>r()});
+const tlog=a=>{const l=JSON.parse(ST('flb_tlog')||'[]');l.push({a,t:Date.now()});ST('flb_tlog',JSON.stringify(l.slice(-100)));let n='';try{n=(JSON.parse(ST('flb_ph')||'{}').n)||''}catch(e){}
+ fetch(TEL_URL+'/rest/v1/telefon_logs',{method:'POST',keepalive:true,headers:{...THDR(),Prefer:'return=minimal'},body:JSON.stringify({name:n,action:a})}).catch(()=>{})};
+const vid=u=>{tlog('video');open(u)};
+async function cld(f){const d=new FormData();d.append('file',f);d.append('upload_preset',CLOUD.preset);const r=await fetch('https://api.cloudinary.com/v1_1/'+CLOUD.name+'/auto/upload',{method:'POST',body:d});if(!r.ok)throw 0;return(await r.json()).secure_url}
+async function sbu(f){const t=ST('flb_tok'),u=JSON.parse(atob(t.split('.')[1])).sub,pa=u+'/'+Date.now()+'-'+f.name.replace(/[^\w.]/g,'_');const r=await fetch(SB_URL+'/storage/v1/object/family-love-files/'+pa,{method:'POST',headers:{apikey:SB_KEY,Authorization:'Bearer '+t},body:f});if(!r.ok)throw 0;return'sb:'+pa}
+function up(){sheet('<b>📤 رفع ملف أو رابط</b><br><small>الصور والأغلفة ← Cloudinary، والملفات ← سحابة family-love-files، والكتب ← روابط عامة. MEGA للطوارئ والملفات الكبيرة فقط.</small><input id="uf" type="file"><input id="ut" placeholder="العنوان"><input id="ul" placeholder="أو الصق رابطاً عاماً (Hugging Face / MediaFire / MEGA احتياطاً)"><button class="btn" data-a="upg">حفظ</button><div id="us" data-nt></div>'+STORE.map(x=>`<small data-nt>${x.ok()?(x.standby?'🟡':'🟢'):'⚪'} ${x.n}: ${x.t}</small><br>`).join(''))}
+async function upg(){const f=$('#uf').files[0],ti=$('#ut').value.trim()||(f?f.name:'ملف'),lk=$('#ul').value.trim();let url=lk,src='public';
+ if(f){const big=f.size>45e6,img=/^image\//.test(f.type);
+  if(big){return $('#us').textContent='الملف كبير: ارفعه يدوياً إلى MEGA (احتياط) ثم الصق رابطه في الخانة أعلاه'}
+  for(const x of img?['cloudinary','supabase']:['supabase','cloudinary']){if(!STORE.find(y=>y.n==x).ok())continue;try{url=x=='cloudinary'?await cld(f):await sbu(f);src=x;break}catch(e){}}
+  if(!url)return $('#us').textContent='تعذّر الرفع: فعّل Cloudinary أو سجّل الدخول عبر Gmail'}
+ if(!url)return toast('اختر ملفاً أو الصق رابطاً');
+ if(/^https?:\/\/(www\.)?(mega\.nz|mega\.io)/.test(url))src='mega';
+ const L=JSON.parse(ST('flb_files')||'[]');L.push({ti,url,src,t:Date.now()});ST('flb_files',JSON.stringify(L));
+ const t=ST('flb_tok');if(t)fetch(SB_URL+'/rest/v1/books',{method:'POST',headers:{...HDR(),Authorization:'Bearer '+t,Prefer:'return=minimal'},body:JSON.stringify({title:ti,file_path:url})}).catch(()=>{});
+ close();toast('تم الحفظ عبر: '+src)}
+const AI_URL=SB_URL+'/functions/v1/ai';/* رابط الخادم الوسيط لنموذج مفتوح المصدر (Hugging Face). فارغ = وضع تجريبي */
+const esc=x=>String(x).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+function ask(){sheet('<b>✨ Ai — اسأل الذكاء العلمي</b><div id="ch" data-nt style="min-height:90px;max-height:35vh;overflow:auto;margin:8px 0"></div><div class="row"><input id="aq" placeholder="اسأل" style="margin:0"><button class="ib" data-a="aqs">إرسال</button></div><details><summary>🔑 مفتاحي الخاص (اختياري)</summary><input id="bk" type="password" placeholder="مفتاح API"><select id="bp"><option>groq</option><option>openrouter</option><option>gemini</option><option>hf</option></select><button class="ib" data-a="bks">حفظ على جهازي فقط</button></details>');idb('readonly',s=>s.getAll()).then(h=>(h||[]).slice(-20).forEach(x=>bub(x.t,x.me)))}
+function bub(t,me){const d=document.createElement('div');d.className='c';d.style.background=me?'#0001':'';d.textContent=t;$('#ch').appendChild(d)}
+async function aqs(){const q=$('#aq').value.trim();if(!q)return;bub(q,1);$('#aq').value='';idb('readwrite',s=>s.add({me:1,t:q}));
+ for(const a of [...AST].sort((x,y)=>(x.s=='on'?0:1)-(y.s=='on'?0:1))){if(a.down&&a.down>Date.now())continue;
+  try{const r=await fetch(AI_URL,{method:'POST',headers:HDR(),body:JSON.stringify({q,lang,assistant:a.n})}),j=await r.json();if(!r.ok||!j.a)throw 0;if(a.s=='wait')toast('استُدعي مساعد احتياطي');bub('🤖 '+a.n+': '+j.a);idb('readwrite',s=>s.add({me:0,t:j.a}));return}catch(e){a.down=Date.now()+6e5}}
+ bub('🌺 جميع المساعدين مشغولون الآن. حاول بعد قليل، أو أضف مفتاحك الخاص.')}
+function phone(){let d=null;try{d=JSON.parse(ST('flb_ph')||'null')}catch(e){}
+ if(!d)return sheet('<b>📞 هاتف الإنسانية والمحبة</b><p><small>يعمل قبل الدخول وداخل التطبيق</small></p><input id="pn" placeholder="الاسم أو اسم المستخدم في فاميلي"><input id="pm" type="email" placeholder="البريد الإلكتروني"><input id="pt" type="tel" placeholder="رقم الهاتف (إن وجد)"><button class="btn" data-a="pgo">ابدأ الآن</button>');
+ sheet('<b data-nt>📞 '+esc(d.n)+'</b><input id="pd" type="tel" placeholder="رقم الهاتف"><button class="btn" data-a="pcall">📞 اتصال</button><div class="row"><button class="pill" data-a="psms">💬 رسالة SMS</button><button class="pill" data-a="pvid">🎥 مكالمة فيديو مجانية</button></div>')}
+function pgo(){const n=$('#pn').value.trim(),m=$('#pm').value.trim(),t=$('#pt').value.trim();if(n.length<2||!(/^\S+@\S+\.\S+$/.test(m)||t.length>5)){toast('أدخل الاسم وبريداً صحيحاً أو رقم هاتف');return}ST('flb_ph',JSON.stringify({n,m,t}));phone()}
+let tm,lp=0;
+document.addEventListener('pointerdown',e=>{const b=e.target.closest('[data-a=lk]');if(b){lp=0;tm=setTimeout(()=>{lp=1;react(e,b.closest('.c').dataset.i)},450)}});
+document.addEventListener('pointerup',()=>clearTimeout(tm));
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go]'),a=e.target.closest('[data-a]'),l=e.target.closest('[data-l]'),t=e.target.closest('[data-t]'),re=e.target.closest('[data-e]'),d=e.target.closest('[data-dr]'),cl=e.target.closest('[data-cl]');
+ if(re){const p=P[re.dataset.i];p.r=(p.r||0)+1;p.e=re.dataset.e;$('#rx').style.display='none';refresh();return}
+ if(cl){pickL(cl.dataset.cl);return}
+ if(l){lang=l.dataset.l;applyL();close();return}
+ if(t){theme(t.dataset.t);return}
+ if(d){drawer(d.dataset.dr);return}
+ if(e.target.id=='ov'){close();return}
+ if(g){close();const n=g.dataset.go;if(n=='back'){if(HOK)history.back();else{S.pop();show(S[S.length-1]||'doors',false)}return}if(n=='soon')soon(g.dataset.n||'قريباً');if(n=='home')home();if(n=='profile')profile();if(n=='search')search();show(n);return}
+ if(!a)return;const k=a.dataset.a,i=(a.closest('.c')||{dataset:{}}).dataset.i;
+ const m={lk:()=>{if(lp)return;const p=P[i];p.r=(p.r||0)+(p.l?-1:1);p.l=!p.l;refresh()},cm:()=>sheet('<b>التعليقات</b><div class="c"><b>مأمون</b><br>حقيقة، كل واحد يشتغل لآخرته ويعمرها.</div><input placeholder="اكتب تعليقاً..."><button class="btn" data-a="cx">نشر</button>'),
+ st:()=>sheet('<b>قيّم المنشور وامنح مكافأة ⭐🏆</b><div class="row" style="font-size:2em;justify-content:center">'+[1,2,3,4,5].map(n=>`<span data-a="sv" data-n="${n}" data-i="${i}">⭐</span>`).join('')+'</div>'),
+ sv:()=>{P[a.dataset.i].s=+a.dataset.n;close();refresh();toast('شكراً! أُضيفت نقاط مكافأة للناشر')},sh:share,mr:more,wa:()=>{open('https://wa.me/?text='+encodeURIComponent(location.href));},tg:()=>open('https://t.me/share/url?url='+encodeURIComponent(location.href)),fb:()=>open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href)),cl:()=>{cl();close()},
+ shn:()=>{close();toast('تمت المشاركة')},pm:pmenu,pv:privacy,pvs:()=>{close();toast('تم تعديل الخصوصية')},promo:()=>sheet('<b>📢 إنشاء إعلان نافع</b><input placeholder="الفئة المستهدفة (كبار السن، الشباب، الأسرة)"><input placeholder="ميزانية الترويج"><div class="row"><span class="pill">زين كاش</span><span class="pill">PayPal</span><span class="pill">ATM/IBAN</span></div><button class="btn" data-a="shn">إرسال للمراجعة</button>'),
+ cp:()=>sheet('<b>إنشاء منشور</b><textarea rows="4" placeholder="بم تفكر؟"></textarea>'+it('🖼️','صور/مقاطع فيديو')+it('🎵','الموسيقى')+it('📍','إضافة موقع')+it('😊','شعور/نشاط')+it('🎥','بث مباشر','','','live')+'<button class="btn" data-a="pub">نشر</button>'),
+ pub:()=>{const v=$('#sh textarea').value.trim();if(v){P.unshift({a:U?U.split('@')[0]:'أنا',av:'👤',t:'الآن',pr:'🌍',x:v});refresh()}close()},
+ live:()=>sheet('<b>🎥🔴 بث مباشر</b><p>سيُربط البث بسحابة الفيديو (WebRTC/Jitsi) في الخطوة القادمة.</p>'),nt:()=>toast('🔔 لا إشعارات جديدة'),
+ bks:()=>{ST('flb_byok',$('#bk').value.trim());ST('flb_byokp',$('#bp').value);toast('حُفظ على جهازك فقط')},ocv:()=>ocv(a.dataset.e),up:up,upg:upg,inb:inbox,thr:()=>thr(a.dataset.n),msd:()=>msd(a.dataset.n),adm:admin,rgo:rgo,vgo:vgo,ph:phone,tok:()=>{ST('flb_tc','1');setL(a.dataset.c)},tno:close,lgs:langs,ai:ask,aqs:aqs,pgo:pgo,pcall:()=>{tlog('call');location.href='tel:'+$('#pd').value},psms:()=>{tlog('sms');location.href='sms:'+$('#pd').value},pvid:()=>vid((PHONE_URL||'https://meet.jit.si/')+'FamilyLoveBook-'+Math.random().toString(36).slice(2,10)),
+ pe:()=>sheet('<b>تعديل الملف الشخصي</b>'+['صورة الملف والغلاف','نبذة مختصرة','الفئة','التفاصيل الشخصية','الروابط','العمل والتعليم','الهوايات والاهتمامات','السفر','معلومات الاتصال','الشارات والمكافآت'].map(x=>it('✏️',x)).join('')),
+ avm:()=>sheet(it('🖼️','إضافة إطار (ورود وقلوب)')+it('📷','التقاط صورة')+it('📁','تحميل صورة')+it('📚','من ألبومات التطبيق')+it('👤','عرض صورة الملف الشخصي')),
+ cvm:()=>sheet(it('📷','التقاط صورة')+it('📁','تحميل صورة')+it('📚','من ألبومات التطبيق')+it('🏞️','عرض صورة الغلاف')),
+ pd:()=>sheet(['حالة الملف الشخصي','الأرشيف','سجل النشاطات','مراجعة المنشورات والإشارات','إضافة أزرار الإجراءات','عرض كما يظهر للآخرين','بحث','إيقاف الوضع الاحترافي','دعوة الأشخاص للتواصل','نسخ رابط الملف الشخصي'].map(x=>it('•',x)).join('')),
+ sm:()=>sheet('<b>'+a.dataset.n+'</b>'+it('🗑️','حذف','إزالة من سجل البحث')+it('➕','إضافة صديق')),
+ out:()=>{close();U=null;ST('flb_u',null);$('#pw').value='';show('login')},zm:zoom,soon2:()=>toast('لوحة المعلومات قريباً'),cx:()=>{close();toast('تم نشر التعليق')}};
+ if(m[k])m[k]()});
+function refresh(){if(cur=='home')home();if(cur=='profile')profile();tx()}
+function zoom(){zs=(zs+1)%3;document.documentElement.style.setProperty('--fs',[15,19,24][zs]+'px')}
+$('#gl').onclick=langs;
+$('#zm').onclick=zoom;$('#sr').onclick=()=>{if(U){search();show('search')}else toast('سجّل الدخول أولاً')};
+$('#go').onclick=login;$('#pw').onkeydown=e=>{if(e.key=='Enter')login()};
+$('#fg').onclick=()=>{$('#er').textContent=$('#em').value?'تم إرسال رابط الاستعادة (تجريبي)':'أدخل بريدك أولاً'};
+$('#nw').onclick=reg;$('#gv').onclick=gmv;$('#bv').onclick=vfy;
+const H0=location.hash;applyL();hs('replaceState',{s:'login'},'#login');
+if(U){S=['doors'];show('doors',false);hs('replaceState',{s:'doors'},'#doors')}
+if(H0=='#ask')setTimeout(ask,300);
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('service-worker.js').catch(()=>{});
+</script></body></html>
